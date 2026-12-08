@@ -108,3 +108,72 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{o
 
 /* A quiet clue to the hidden playroom. */
 .room-hint{max-width:600px;margin:28px auto 0;color:#80654d;font-size:11px;text-align:center}.room-hint summary{cursor:pointer;list-style-position:inside;padding:10px}.room-hint p{padding:12px 20px;background:#fff9ef;border:1px solid #e1d3c1;border-radius:16px;line-height:2}.room-hint summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+/* LOVOTの一日 */
+.lovot-day-card {
+  max-width: 52rem;
+  margin-inline: auto;
+  padding: clamp(1rem, 5vw, 3.5rem);
+  border: 1px solid var(--line);
+  border-radius: 1.5rem;
+  background: var(--white);
+}
+
+.lovot-day-note,
+.lovot-day-events p {
+  color: var(--muted);
+}
+
+.lovot-day-period {
+  margin-block: 1.75rem .5rem;
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.lovot-day-events {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.lovot-day-events li {
+  display: grid;
+  grid-template-columns: 3.25rem minmax(0, 1fr);
+  gap: clamp(.4rem, 2vw, 1rem);
+}
+
+.lovot-day-events time {
+  padding-top: .85rem;
+  color: var(--accent);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.lovot-day-events li > div {
+  position: relative;
+  padding: .7rem 0 .9rem clamp(.9rem, 3vw, 1.5rem);
+  border-inline-start: 2px solid var(--line);
+}
+
+.lovot-day-events li > div::before {
+  position: absolute;
+  inset-block-start: 1.25rem;
+  inset-inline-start: -5px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent);
+  content: "";
+}
+
+.lovot-day-events h4 {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+.lovot-day-events p {
+  margin-block-start: .2rem;
+  font-size: .875rem;
+  line-height: 1.7;
+}
